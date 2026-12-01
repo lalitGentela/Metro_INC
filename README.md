@@ -1,5 +1,3 @@
-# Metro_INC
-
 
 # Metro Inc.: Building a Cash-Efficient and Resilient Grocery Supply Chain
 
